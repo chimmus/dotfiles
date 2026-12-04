@@ -35,3 +35,6 @@ alias devconup='devcontainer up --docker-path podman --workspace-folder'
 
 if command -v mise >/dev/null 2>&1; then eval "$(mise activate zsh)"; fi
 
+export TODO_DIR="$HOME/Documents/loci"
+export TODO_FILE="$TODO_DIR/todo.md"
+export DONE_FILE="$TODO_DIR/done.md"
