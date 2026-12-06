@@ -6,6 +6,10 @@ if command -v mise >/dev/null 2>&1; then eval "$(mise activate bash)"; fi
 export EDITOR="nvim"
 export VISUAL="nvim"
 
+if command -v podman > /dev/null && [[ -n "$XDG_RUNTIME_DIR" ]]; then
+    export DOCKER_HOST="unix://$XDG_RUNTIME_DIR/podman/podman.sock"
+fi
+
 eval "$(starship init bash)"
 eval "$(fzf --bash)"
 

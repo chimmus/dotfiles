@@ -11,6 +11,10 @@ export VISUAL="nvim"
 eval "$(starship init zsh)"
 eval "$(fzf --zsh)"
 
+if command -v podman > /dev/null && [[ -n "$XDG_RUNTIME_DIR" ]]; then
+    export DOCKER_HOST="unix://$XDG_RUNTIME_DIR/podman/podman.sock"
+fi
+
 alias la="ls -a"
 alias repo="cd ~/repos"
 alias otto="cd ~/sandbox/o ; ollama launch claude --model gemma4:31b-cloud"
