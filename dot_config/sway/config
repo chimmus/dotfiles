@@ -76,6 +76,7 @@ output * bg /usr/share/backgrounds/default.jxl fill
     bindsym $mod+Shift+Return exec firefox
     bindsym $mod+p exec swaylock -f
     bindsym $mod+e exec thunar
+    bindsym $mod+o exec flatpak run md.obsidian.Obsidian
 
     # Kill focused window
     bindsym $mod+q kill
