@@ -80,7 +80,6 @@ output * bg /usr/share/backgrounds/default.jxl fill
 
     # Kill focused window
     bindsym $mod+q kill
-    bindsym $mod+w kill
 
     # Start your launcher
     bindsym $mod+d exec $menu
