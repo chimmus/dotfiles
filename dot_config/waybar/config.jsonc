@@ -27,6 +27,7 @@
         "clock",
         "tray"
     ],
+
     // Modules configuration
     // "sway/workspaces": {
     //     "disable-scroll": true,
