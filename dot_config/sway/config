@@ -221,6 +221,15 @@ mode "resize" {
 }
 bindsym $mod+r mode "resize"
 
+# Obsidian
+assign [app_id="(?i)obsidian"] workspace number 3
+assign [class="(?i)obsidian"] workspace number 3
+
+# Autoopen apps
+exec swaymsg "workspace number 1; exec firefox"
+exec swaymsg "workspace number 2; exec foot"
+exec swaymsg "workspace number 3; exec flatpak run md.obsidian.Obsidian"
+
 # Include configs from 3 locations:
 #  - /usr/share/sway/config.d
 #  - /etc/sway/config.d
