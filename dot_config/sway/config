@@ -84,7 +84,9 @@ output eDP-1 scale 1
     bindsym $mod+q kill
 
     # Start your launcher
-    bindsym $mod+d exec $menu
+    bindsym $mod+d exec rofi -show drun
+    bindsym $mod+s exec $menu
+    bindsym $mod+f exec rofi -show filebrowser
 
     # Drag floating windows by holding down $mod and left mouse button.
     # Resize them with right mouse button + $mod.
