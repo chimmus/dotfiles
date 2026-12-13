@@ -224,8 +224,8 @@ mode "resize" {
 bindsym $mod+r mode "resize"
 
 # Obsidian
-assign [app_id="(?i)obsidian"] workspace number 3
-assign [class="(?i)obsidian"] workspace number 3
+assign [app_id="(?i)obsidian"] workspace number 4
+assign [class="(?i)obsidian"] workspace number 4
 
 # Autoopen apps
 exec swaymsg "workspace number 1; exec firefox"
