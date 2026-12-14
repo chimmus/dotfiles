@@ -1,4 +1,3 @@
-
 export MANPATH=$HOME/.local/share/man:$MANPATH
 export PATH=$HOME/.local/bin:$PATH
 
@@ -6,7 +5,7 @@ if command -v mise >/dev/null 2>&1; then eval "$(mise activate bash)"; fi
 export EDITOR="nvim"
 export VISUAL="nvim"
 
-if command -v podman > /dev/null && [[ -n "$XDG_RUNTIME_DIR" ]]; then
+if command -v podman >/dev/null && [[ -n "$XDG_RUNTIME_DIR" ]]; then
     export DOCKER_HOST="unix://$XDG_RUNTIME_DIR/podman/podman.sock"
 fi
 
@@ -21,7 +20,6 @@ alias lla="ls -la"
 alias lal="ls -la"
 alias fcat='fzf --preview "cat {}"'
 alias v="nvim"
-alias s="spf"
 alias podmane="podman exec -it -u vscode"
 
 alias python="python3"
@@ -35,8 +33,6 @@ alias devconup='devcontainer up --docker-path podman --workspace-folder'
 
 if command -v mise >/dev/null 2>&1; then eval "$(mise activate bash)"; fi
 
-
 export TODO_DIR="$HOME/Documents/loci"
 export TODO_FILE="$TODO_DIR/todo.md"
 export DONE_FILE="$TODO_DIR/done.md"
-
