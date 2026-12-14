@@ -1,5 +1,5 @@
 add_newline = false
-format = "$username$hostname $directory$character"
+format = "$container$username$hostname $directory$character"
 # format = "$directory$character"
 
 [username]
@@ -11,6 +11,10 @@ style_user = "fg:#749DEB bold"
 ssh_only = false
 format = "[@$hostname]($style)"
 style = "fg:#749DEB bold"
+
+[container]
+format = "[$symbol]($style)"
+symbol = "⬢ "
 
 [directory]
 truncation_length = 1
