@@ -88,6 +88,11 @@ output eDP-1 scale 1
     bindsym $mod+c exec $menu
     bindsym $mod+f exec rofi -show filebrowser
 
+    bindsym $mod+z exec ~/.local/bin/rzsh
+    # Make sure the rzsh window is floating
+    for_window [app_id="rz"] floating enable
+    for_window [app_id="rz"] resize set 1200 800
+
     # Drag floating windows by holding down $mod and left mouse button.
     # Resize them with right mouse button + $mod.
     # Despite the name, also works for non-floating windows.
