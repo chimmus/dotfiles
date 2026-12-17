@@ -86,7 +86,7 @@ output eDP-1 scale 1
     # Start your launcher
     bindsym $mod+d exec rofi -show drun
     bindsym $mod+c exec $menu
-    bindsym $mod+f exec rofi -show filebrowser
+    bindsym $mod+f exec rofi -show filebrowser -filebrowser-directory /var/home/chimmus
 
     bindsym $mod+z exec ~/.local/bin/rzsh
     # Make sure the rzsh window is floating
