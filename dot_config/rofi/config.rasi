@@ -9,3 +9,10 @@
 
 //@theme "/usr/share/rofi/themes/android_notification.rasi"
 @theme "/var/home/chimmus/.config/rofi/meow.rasi"
+
+configuration {
+    sort: true;
+    sorting-method: "fzf-v2";
+    matching: "fuzzy";
+    modi: "drun,run,zsh:~/.local/bin/rzsh";
+}

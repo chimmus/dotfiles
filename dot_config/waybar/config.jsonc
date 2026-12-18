@@ -124,7 +124,7 @@
     "clock": {
         // "timezone": "America/New_York",
         "interval": 60,
-        "format": "{:%I:%M %p}",
+        "format": "{:%a %I:%M %p}",
         "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
         "format-alt": "{:%d/%m/%Y}"
     },

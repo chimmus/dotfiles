@@ -10,6 +10,7 @@ if command -v mise >/dev/null 2>&1; then eval "$(mise activate zsh)"; fi
 # Setting NeoVim as the default editor
 export EDITOR="nvim"
 export VISUAL="nvim"
+export SUDO_EDITOR="nvim"
 
 # Starship
 eval "$(starship init zsh)"
@@ -31,6 +32,7 @@ alias fcat="fzf --preview "cat {}""
 alias v="nvim"
 alias podmane="podman exec -it -u vscode"
 alias artcat='arttime --nolearn -a kissingcats -b kissingcats2 -t "Sometimes it’s the people no one imagines anything of who do the things that no one can imagine" --ac 8'
+alias ff='fastfetch --logo fedora'
 
 # Python alias
 alias python="python3"
