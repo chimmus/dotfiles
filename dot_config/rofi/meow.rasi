@@ -34,11 +34,11 @@
     alternate-active-foreground: @active-foreground;
     active-background:           #1a1b26;
     selected-active-background:  #7aa2f7;
-    font: "Iosevka Nerd Font Propo 15";
+    font: "Iosevka Nerd Font Propo 16";
 }
 window {
     background-color: @background;
-    border:           2px;
+    border:           4px;
     border-color: #7aa2f7;
     padding:          5;
 }
