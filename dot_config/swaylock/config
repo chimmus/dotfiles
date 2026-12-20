@@ -6,6 +6,7 @@
 # e.g. image=$HOME/Pictures/default.png
 # image=/usr/share/backgrounds/default.jxl
 image=/var/wallpapers/default.png
+# image=/var/wallpapers/lock.png
 scaling=fill
 
 color=1a1b26
@@ -38,3 +39,35 @@ text-caps-lock-color=e0af68
 text-ver-color=7aa2f7
 text-wrong-color=f7768e
 font=SF Mono Terminal
+
+# #FED065
+# color=transparent
+# bs-hl-color=FED065
+# caps-lock-bs-hl-color=FED065
+# caps-lock-key-hl-color=D9A441
+# inside-color=00000000
+# inside-clear-color=00000000
+# inside-caps-lock-color=00000000
+# inside-ver-color=00000000
+# inside-wrong-color=00000000
+# key-hl-color=D9A441
+# layout-bg-color=00000000
+# layout-border-color=00000000
+# layout-text-color=c0caf5
+# line-color=00000000
+# line-clear-color=00000000
+# line-caps-lock-color=00000000
+# line-ver-color=00000000
+# line-wrong-color=00000000
+# ring-color=FED065
+# ring-clear-color=7dcfff
+# ring-caps-lock-color=e0af68
+# ring-ver-color=FED065
+# ring-wrong-color=f7768e
+# separator-color=00000000
+# text-color=c0caf5
+# text-clear-color=7dcfff
+# text-caps-lock-color=e0af68
+# text-ver-color=FED065
+# text-wrong-color=f7768e
+# font=SF Mono Terminal

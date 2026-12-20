@@ -1,10 +1,13 @@
 # tuxedo config
-theme = Terminal
-density = comfortable
-sort = priority
+theme = "Terminal"
+density = "comfortable"
+sort = "due"
 show_left = false
 show_right = false
 show_line_num = true
+show_task_count = true
 show_status_bar = true
 show_done = false
 show_future = false
+show_blocked = true
+week_start = "sunday"
