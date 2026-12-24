@@ -85,10 +85,12 @@ output eDP-1 scale 1
 
     # Start your launcher
     bindsym $mod+d exec rofi -show drun
+    bindsym $mod+Shift+d exec ~/.local/bin/d
     bindsym $mod+c exec $menu
     bindsym $mod+f exec rofi -show filebrowser -filebrowser-directory /var/home/chimmus
-
     bindsym $mod+z exec ~/.local/bin/rzsh
+    bindsym $mod+Shift+x exec ~/.local/bin/zbw
+
     # Make sure the rzsh window is floating
     for_window [app_id="rz"] floating enable
     for_window [app_id="rz"] resize set 1200 800
@@ -97,7 +99,7 @@ output eDP-1 scale 1
     # Resize them with right mouse button + $mod.
     # Despite the name, also works for non-floating windows.
     # Change normal to inverse to use left mouse button for resizing and right
-    # mouse button for dragging.
+    # mouse button for draggin.
     floating_modifier $mod normal
 
     # Reload the configuration file
@@ -108,6 +110,8 @@ output eDP-1 scale 1
 
     default_border pixel 4
     default_floating_border pixel 4
+    for_window [app_id=".*"] border pixel 4
+    for_window [class=".*"] border pixel 4
 
     client.focused          #7aa2f7 #7aa2f7 #1a1b26 #7aa2f7   #7aa2f7
     client.focused_inactive #3b4261 #3b4261 #c0caf5 #3b4261   #3b4261

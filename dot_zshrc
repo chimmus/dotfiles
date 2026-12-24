@@ -33,6 +33,7 @@ alias v="nvim"
 alias podmane="podman exec -it -u vscode"
 alias artcat='arttime --nolearn -a kissingcats -b kissingcats2 -t "Sometimes it’s the people no one imagines anything of who do the things that no one can imagine" --ac 8'
 alias ff='fastfetch --logo fedora'
+alias mpv='flatpak run io.mpv.Mpv'
 
 # Python alias
 alias python="python3"
@@ -49,3 +50,11 @@ if command -v mise >/dev/null 2>&1; then eval "$(mise activate zsh)"; fi
 export TODO_DIR="$HOME/Documents/loci"
 export TODO_FILE="$TODO_DIR/todo.md"
 export DONE_FILE="$TODO_DIR/done.md"
+
+podman() {
+    if [[ "$1" == "ps" ]]; then
+        command podman "$@" --format 'table {{.ID}}\t{{printf "%.25s" .Image}}\t{{.Command}}\t{{.RunningFor}}\t{{.Status}}\t{{printf "%.20s" .Ports}}\t{{.Names}}' | sed '1s/RUNNING FOR/CREATED    /'
+    else
+        command podman "$@"
+    fi
+}
